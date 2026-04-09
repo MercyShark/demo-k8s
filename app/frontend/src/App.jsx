@@ -54,7 +54,7 @@ export default function App() {
   return (
     <div style={styles.container}>
       <div style={styles.card}>
-        <div style={styles.title}>K8s Demo App</div>
+        <div style={styles.title}>K8s Demo App GG </div>
         <div style={styles.subtitle}>React + Node.js running in Kubernetes</div>
 
         {error && <div style={styles.error}>{error}</div>}
