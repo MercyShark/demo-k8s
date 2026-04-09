@@ -7,7 +7,7 @@ const PORT = process.env.PORT || 3000;
 app.use(express.json());
 
 app.get("/api/health", (_req, res) => {
-  res.json({ status: "ok i'm doing good VERSION 2.", timestamp: new Date().toISOString() });
+  res.json({ status: "ok i'm doing good VERSION 3.", timestamp: new Date().toISOString() });
 });
 
 app.get("/api/message", (_req, res) => {
